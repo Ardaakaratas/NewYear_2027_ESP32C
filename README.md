@@ -1,4 +1,4 @@
-# ESP32-C3 New Year 2027 OLED Show
+# ESP32-C3 New Year 2027 
 
 Simple New Year 2027 project built on an **ESP32-C3 Super Mini**, a **1.3" SH1106 I2C OLED (128×64)**, two push buttons, and a buzzer. Powered over USB-C.
 
