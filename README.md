@@ -8,7 +8,6 @@ https://github.com/user-attachments/assets/1c3bb38b-f6b5-4623-a021-d9d0c61d9cc6
 
 ## Modes
 
-- **Countdown:** Idles at `00:00:10` with falling snow. Long-pressing Button 2 starts a 10-second countdown, then triggers a 4-scene 2027 animation (fireworks, confetti, Christmas tree, city skyline) and plays *"We Wish You a Merry Christmas"*.
 - **Fireworks:** Gravity-based fireworks over a city skyline.
 - **Snow Globe:** Animated pine tree with snowfall (Button 2 adds wind).
 - **2027 Fortune Wheel:** Picks a random 2027 message on button press.
