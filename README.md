@@ -76,13 +76,6 @@ https://github.com/user-attachments/assets/1c3bb38b-f6b5-4623-a021-d9d0c61d9cc6
 
 > **4-Pin Push Button Tip:** Straddle each 4-pin button across the breadboard center trench and wire **only two diagonally opposite legs** (e.g., Top-Left → GPIO, Bottom-Right → GND). Leave the other two legs disconnected.
 
-### ESP32-C3 Super Mini Pinout Reference
-
-![ESP32-C3 Super Mini Pinout](docs/esp32c3_pinout.png)
-
-### Complete Wiring Diagram
-
-![ESP32-C3 New Year 2027 Wiring Diagram](docs/wiring_diagram.png)
 
 ---
 
@@ -109,33 +102,6 @@ https://github.com/user-attachments/assets/1c3bb38b-f6b5-4623-a021-d9d0c61d9cc6
    - **Port:** Select your ESP32-C3 USB port
 5. **Upload** and long-press **Button 2** to test the 10-second countdown and 4-scene finale!
 
-### Option 2: `arduino-cli`
-
-```bash
-arduino-cli compile \
-  --fqbn "esp32:esp32:nologo_esp32c3_super_mini:CDCOnBoot=cdc" \
-  --upload \
-  -p /dev/cu.usbmodem101 \
-  firmware/esp32c3_newyear_2027
-```
-
----
-
-## Repository Structure
-
-```text
-ESP32C3_NewYear_2027/
-├── README.md
-├── LICENSE
-├── .gitignore
-├── docs/
-│   ├── demo.mp4                 # Compressed hardware demo video with audio (< 10 MB)
-│   ├── esp32c3_pinout.png       # Zoomed ESP32-C3 Super Mini top-view pinout (with GPIO 5 Buzzer)
-│   └── wiring_diagram.png       # Complete breadboard, OLED, 2-button & buzzer wiring diagram
-└── firmware/
-    └── esp32c3_newyear_2027/
-        └── esp32c3_newyear_2027.ino
-```
 
 ---
 
